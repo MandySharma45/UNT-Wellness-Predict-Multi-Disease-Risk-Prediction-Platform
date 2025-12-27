@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #00CED1 0%, #20B2AA 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* .features-column {
+    max-width: 320px;
+    vertical-align: top;
+}
+
+.feature-list {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.feature-list li {
+    background: #f8f9fa;
+    margin-bottom: 6px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    border-left: 4px solid #00b3b3;
+    font-size: 13px;
+} */
+
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    max-width: 600px;
+    width: 100%;
+}
+
+h1, h2, h3 {
+    color: #008B8B;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    color: #2F4F4F;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+input[type="file"],
+select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #B0E0E6;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background: white;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+select:focus {
+    outline: none;
+    border-color: #00CED1;
+    box-shadow: 0 0 10px rgba(0, 206, 209, 0.3);
+}
+
+button,
+.btn {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #00CED1 0%, #20B2AA 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    margin-top: 10px;
+}
+
+button:hover,
+.btn:hover {
+    background: linear-gradient(135deg, #20B2AA 0%, #008B8B 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 206, 209, 0.4);
+}
+
+button:active,
+.btn:active {
+    transform: translateY(0);
+}
+
+.logout-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    padding: 12px;
+    background: linear-gradient(135deg, #FF6B6B 0%, #FF5252 100%);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.logout-link:hover {
+    background: linear-gradient(135deg, #FF5252 0%, #E53935 100%);
+    transform: translateY(-2px);
+}
+
+.result-container {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+}
+
+.result-text {
+    font-size: 24px;
+    color: #2F4F4F;
+    margin: 30px 0;
+    padding: 20px;
+    background: #E0F7FA;
+    border-radius: 10px;
+    border-left: 5px solid #00CED1;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #00CED1 0%, #20B2AA 100%);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.back-link:hover {
+    background: linear-gradient(135deg, #20B2AA 0%, #008B8B 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 206, 209, 0.4);
+}
+
+.role-badge {
+    display: inline-block;
+    padding: 8px 16px;
+    background: #00CED1;
+    color: white;
+    border-radius: 20px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.welcome-text {
+    color: #2F4F4F;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+#disease-fields {
+    margin-top: 20px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: #E0F7FA;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border-left: 4px solid #00CED1;
+}
+
+.dashboard-body {
+    background: linear-gradient(135deg, #00CED1 0%, #20B2AA 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.dashboard-container {
+    max-width: 800px;
+    margin: 0 auto;
+}

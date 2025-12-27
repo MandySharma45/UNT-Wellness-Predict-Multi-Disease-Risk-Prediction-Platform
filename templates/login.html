@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login - UNT Wellness</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🏥 UNT Wellness Portal</h1>
+        <h2>Login</h2>
+
+        <form method="POST" action="/login">
+            <!-- ROLE SELECTION -->
+            <div class="form-group">
+                <label for="role">Select Role:</label>
+                <select name="role" id="role" required onchange="updateCredentials()">
+                    <option value="">-- Select Role --</option>
+                    <option value="patient">Patient</option>
+                    <option value="doctor">Doctor</option>
+                    <option value="nurse">Nurse</option>
+                    <option value="labtech">Lab Technician</option>
+                </select>
+            </div>
+
+            <!-- USERNAME -->
+            <div class="form-group">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+
+            <!-- PASSWORD (HIDDEN FOR PATIENT) -->
+            <div class="form-group" id="passwordDiv">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password">
+            </div>
+
+            <!-- LOGIN BUTTON -->
+            <button type="submit" id="loginBtn">Login</button>
+        </form>
+
+        <!-- DEMO CREDENTIALS BOX -->
+        <div style="margin-top: 20px; padding: 15px; background: #E0F7FA; border-radius: 8px; font-size: 14px;">
+            <strong>Demo Credentials:</strong><br>
+            <div id="demo-creds">
+                <em>Select a role to see credentials</em>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function updateCredentials() {
+            const role = document.getElementById('role').value;
+            const passwordDiv = document.getElementById('passwordDiv');
+            const loginBtn = document.getElementById('loginBtn');
+            const demoCredsDiv = document.getElementById('demo-creds');
+
+            // Demo login info
+            const credentials = {
+                'patient': 'Username: <strong>ravi</strong>',
+                'doctor': 'Username: <strong>dr_smith</strong> | Password: <strong>heart123</strong>',
+                'nurse': 'Username: <strong>nurse_amy</strong> | Password: <strong>nursepass</strong>',
+                'labtech': 'Username: <strong>labtech_john</strong> | Password: <strong>labpass</strong>'
+            };
+
+            // Show/hide password
+            if (role === "patient") {
+                passwordDiv.style.display = "none";
+                loginBtn.innerText = "Continue";
+            } else {
+                passwordDiv.style.display = "block";
+                loginBtn.innerText = "Login";
+            }
+
+            // Update demo creds text
+            if (role && credentials[role]) {
+                demoCredsDiv.innerHTML = credentials[role];
+            } else {
+                demoCredsDiv.innerHTML = '<em>Select a role to see credentials</em>';
+            }
+        }
+    </script>
+
+</body>
+</html>
